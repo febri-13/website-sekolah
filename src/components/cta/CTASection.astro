@@ -16,15 +16,15 @@ interface Props {
 
 const {
   id = 'daftar',
-  title = 'Bergabunglah Bersama Kami',
-  description = 'Wujudkan masa depan cerah putra-putri Anda dengan pendidikan berkualitas di SMP ABBS Surakarta',
+  title = 'Mau lihat sekolahnya dulu?',
+  description = 'Datang ke sekolah, ngobrol dengan guru, dan lihat sendiri suasana belajarnya.',
   primaryButton = {
     text: 'Hubungi Kami',
     href: '/kontak',
   },
   secondaryButton = {
-    text: 'Download Brosur',
-    href: '#',
+    text: 'Lihat Program',
+    href: '/program',
   }
 } = Astro.props;
 ---
@@ -36,11 +36,8 @@ const {
       <div class="pointer-events-none absolute -bottom-24 -right-24 w-72 h-72 rounded-full bg-accent-400/10 blur-3xl"></div>
       <div class="relative max-w-3xl mx-auto">
         <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 mb-6">
-          <span class="relative flex h-2 w-2">
-            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
-            <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
-          </span>
-          <span class="text-white/90 text-xs font-semibold uppercase tracking-[0.15em]">PPDB 2026/2027 Dibuka</span>
+          <span class="w-2 h-2 rounded-full bg-accent-300"></span>
+          <span class="text-white/85 text-xs font-semibold uppercase tracking-[0.15em]">Pendaftaran 2026/2027</span>
         </div>
         <span class="font-hand text-accent-300 text-xl rotate-[-2deg] block mb-4">masih ragu? silakan tanya dulu, gratis!</span>
         <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 leading-tight">
@@ -63,9 +60,10 @@ const {
             {secondaryButton.text}
           </a>
         </div>
-        <div class="mt-8 flex items-center justify-center gap-2">
-          <svg class="w-4 h-4 text-accent-300/60" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8L12 2z"/></svg>
+        <div class="mt-8 flex items-center justify-center gap-3">
+          <span class="h-px w-8 bg-white/20"></span>
           <span class="font-hand text-white/50 text-base rotate-[-1deg]">pendaftaran dibuka sepanjang tahun</span>
+          <span class="h-px w-8 bg-white/20"></span>
         </div>
       </div>
     </div>

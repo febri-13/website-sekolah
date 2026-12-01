@@ -15,13 +15,18 @@ const stats = await sanityClient.fetch<Stat[]>(
 );
 
 const defaultStats: Stat[] = [
-  { order: 1, value: '500+', label: 'Siswa Aktif', icon: 'users' },
+  { order: 1, value: '300+', label: 'Siswa Aktif', icon: 'users' },
   { order: 2, value: '50+', label: 'Guru Berpengalaman', icon: 'award' },
   { order: 3, value: '20+', label: 'Prestasi', icon: 'star' },
   { order: 4, value: '15', label: 'Tahun Berdiri', icon: 'calendar' },
 ];
 
-const displayStats = stats.length > 0 ? stats : defaultStats;
+const baseStats = stats.length > 0 ? stats : defaultStats;
+// Sementara: Sanity masih menyimpan 500+ untuk "Siswa Aktif".
+// Override ini bisa dihapus setelah angkanya diubah ke 300+ lewat Sanity Studio.
+const displayStats = baseStats.map((stat) =>
+  stat.label === 'Siswa Aktif' ? { ...stat, value: '300+' } : stat
+);
 ---
 
 <section class="py-12 md:py-20">

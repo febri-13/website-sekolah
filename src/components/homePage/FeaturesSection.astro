@@ -28,7 +28,7 @@ const defaultFeatures: Feature[] = [
   {
     order: 1,
     title: 'Kurikulum Bilingual',
-    description: 'Pembelajaran dwi bahasa (Indonesia & Inggris) dengan metode modern dan interaktif',
+    description: 'Kelas dan percakapan sehari-hari memakai bahasa Indonesia dan Inggris.',
     icon: 'book',
     borderColor: 'border-primary-500',
     gradientFrom: 'from-primary-500',
@@ -37,7 +37,7 @@ const defaultFeatures: Feature[] = [
   {
     order: 2,
     title: 'Pendidikan Islam',
-    description: 'Pemahaman agama yang kuat dengan tahfidz Al-Qur\'an dan akhlak mulia',
+    description: 'Tahfidz Al-Qur\'an, ibadah harian, dan pembiasaan akhlak.',
     icon: 'home',
     borderColor: 'border-accent-500',
     gradientFrom: 'from-accent-500',
@@ -46,7 +46,7 @@ const defaultFeatures: Feature[] = [
   {
     order: 3,
     title: 'Boarding School',
-    description: 'Asrama nyaman dengan pengawasan 24 jam dan pembinaan karakter terpadu',
+    description: 'Asrama dengan pendampingan harian dan jadwal yang teratur.',
     icon: 'home',
     borderColor: 'border-secondary-400',
     gradientFrom: 'from-secondary-400',
@@ -55,7 +55,7 @@ const defaultFeatures: Feature[] = [
   {
     order: 4,
     title: 'Teknologi Modern',
-    description: 'Fasilitas IT lengkap dengan pembelajaran berbasis teknologi digital',
+    description: 'Lab komputer dan pembelajaran digital yang dipakai sehari-hari.',
     icon: 'monitor',
     borderColor: 'border-primary-500',
     gradientFrom: 'from-primary-500',
@@ -64,7 +64,7 @@ const defaultFeatures: Feature[] = [
   {
     order: 5,
     title: 'Ekstrakurikuler',
-    description: 'Beragam kegiatan untuk mengembangkan bakat dan minat siswa',
+    description: 'Pilihan kegiatan untuk menyalurkan minat dan bakat.',
     icon: 'zap',
     borderColor: 'border-accent-500',
     gradientFrom: 'from-accent-500',
@@ -73,7 +73,7 @@ const defaultFeatures: Feature[] = [
   {
     order: 6,
     title: 'Prestasi Gemilang',
-    description: 'Track record juara di berbagai kompetisi tingkat regional hingga nasional',
+    description: 'Siswa rutin ikut kompetisi dari tingkat kota sampai nasional.',
     icon: 'star',
     borderColor: 'border-secondary-400',
     gradientFrom: 'from-secondary-400',
@@ -92,7 +92,7 @@ const displayFeatures = features.length > 0 ? features : defaultFeatures;
         Kenapa <span class="font-serif font-normal italic text-primary-600 dark:text-primary-400">ABBS?</span>
       </h2>
       <p class="text-slate-600 dark:text-gray-400 mt-4 leading-relaxed max-w-xl">
-        Fasilitas dan program unggulan yang dirancang untuk membekali siswa dengan kompetensi masa depan.
+        Hal-hal yang kami siapkan supaya siswa belajar nyaman dan punya ruang untuk berkembang.
       </p>
     </div>
 
@@ -101,13 +101,10 @@ const displayFeatures = features.length > 0 ? features : defaultFeatures;
         const isLarge = index === 0;
         return isLarge ? (
           <div class="group relative md:col-span-2 md:row-span-2 rounded-2xl p-7 md:p-10 overflow-hidden flex flex-col justify-between bg-gradient-to-br from-primary-50 via-white to-secondary-50 dark:from-primary-950/30 dark:via-gray-900 dark:to-secondary-950/30 border border-slate-200/80 dark:border-gray-800 shadow-sm hover:shadow-md transition-shadow duration-300">
-            <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-primary-500/10 dark:bg-primary-400/10 blur-3xl"></div>
-            <div class="pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-secondary-500/10 dark:bg-secondary-400/10 blur-3xl"></div>
-
             <div class="relative">
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-600/10 dark:bg-primary-400/10 text-primary-700 dark:text-primary-300 text-xs font-semibold tracking-wide mb-6">
                 <span class="w-1.5 h-1.5 rounded-full bg-primary-500 dark:bg-primary-400"></span>
-                Program Unggulan
+                Program utama
               </span>
               <div class={`w-14 h-14 rounded-2xl bg-gradient-to-br ${feature.gradientFrom} ${feature.gradientTo} flex items-center justify-center text-white shadow-md mb-6`}>
                 <i data-feather={feature.icon} class="w-6 h-6"></i>

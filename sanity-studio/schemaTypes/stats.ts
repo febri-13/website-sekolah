@@ -16,7 +16,7 @@ export default defineType({
       name: 'value',
       title: 'Nilai',
       type: 'string',
-      description: 'Contoh: 500+, 50+, 20+',
+      description: 'Contoh: 300+, 50+, 20+',
       validation: (Rule) => Rule.required(),
     }),
     defineField({
@@ -28,9 +28,9 @@ export default defineType({
     }),
     defineField({
       name: 'icon',
-      title: 'Icon (Emoji)',
+      title: 'Icon',
       type: 'string',
-      description: 'Optional: emoji untuk icon',
+      description: 'Nama ikon Feather, mis. users, award, star, calendar',
     }),
     defineField({
       name: 'isActive',
